@@ -43,10 +43,6 @@ export default defineConfig({
     rolldownOptions: {
       external: (id) => {
         if (['vue', 'katex', 'highlight.js', '@kuankuan/k-markdown-parser'].includes(id)) return true;
-        // Make local files external so they aren't bundled together, ensuring 1:1 mapping
-        if (id.startsWith('.') && (id.endsWith('.vue') || id.endsWith('.ts'))) {
-          return true;
-        }
         return false;
       },
       input: inputFiles,
