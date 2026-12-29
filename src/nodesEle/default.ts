@@ -24,6 +24,7 @@ import KMdEleXml from './KMdEleXml.vue';
 import KMdEleLatexInline from './KMdEleLatexInline.vue';
 import KMdEleLatexBlock from './KMdEleLatexBlock.vue';
 import KMdEleImage from './KMdEleImage.vue';
+import KMdEleHardLineBreak from './KMdEleHardLineBreak.vue';
 import type { ComponentsList } from '../options';
 
 const defaultComponents: ComponentsList = {
@@ -52,5 +53,6 @@ const defaultComponents: ComponentsList = {
   'latex-inline': KMdEleLatexInline,
   'latex-block': KMdEleLatexBlock,
   image: KMdEleImage,
+  'hard-line-break': KMdEleHardLineBreak,
 };
 export default defaultComponents;
