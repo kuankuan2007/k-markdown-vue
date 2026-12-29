@@ -1,4 +1,4 @@
-export abstract class HighlightInterface<ResultInfo extends HighlighterInfo=HighlighterInfo> {
+export abstract class HighlightInterface<ResultInfo extends HighlighterInfo = HighlighterInfo> {
   abstract highlight(options: {
     code: string;
     preferLang?: string;

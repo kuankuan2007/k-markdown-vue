@@ -36,7 +36,7 @@ const emits = defineEmits<{
 }>();
 
 const parser = inject(parserSymbol);
-const contentShow = computed(() => toPlant(props.node.content.join("\n"), parser?.value));
+const contentShow = computed(() => toPlant(props.node.content.join('\n'), parser?.value));
 
 const defaultHighlighter = shallowRef<HighlightInterface | null>(null);
 

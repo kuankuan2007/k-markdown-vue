@@ -44,9 +44,9 @@ function render(
 }
 </script>
 <style scoped lang="scss">
-@use "sass:meta";
+@use 'sass:meta';
 .k-markdown-cmp-latex {
-  @include meta.load-css("katex/dist/katex.css");
+  @include meta.load-css('katex/dist/katex.css');
 }
 .k-markdown-cmp-latex .warn {
   opacity: 0.5;

@@ -2,9 +2,9 @@
   <div class="k-md-ele-string">{{ showValue }}</div>
 </template>
 <script setup lang="ts">
-import { computed, inject } from "vue";
-import { parserSymbol } from "../symbols";
-import { toPlant } from "../supports/textConverter";
+import { computed, inject } from 'vue';
+import { parserSymbol } from '../symbols';
+import { toPlant } from '../supports/textConverter';
 
 const props = defineProps<{
   node: string;
