@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@kuankuan/k-markdown-parser':
-        specifier: ^1.3.8
-        version: 1.3.8
+        specifier: ^1.4.0
+        version: 1.4.0
       highlight.js:
         specifier: '>=11.0.0'
-        version: 11.11.1
+        version: 11.13.0
       katex:
         specifier: ^0.17.0
         version: 0.17.0
@@ -205,8 +205,8 @@ packages:
     peerDependencies:
       vite: '>=7.0.0'
 
-  '@kuankuan/k-markdown-parser@1.3.8':
-    resolution: {integrity: sha512-6q3i1s85bGUUn5r8alL2Qhk3juU22/QBAl4cE0+exbNsaW1Rdaco1AbTn3NMqNps8EnZJlk14I39jEX2cQjC1Q==}
+  '@kuankuan/k-markdown-parser@1.4.0':
+    resolution: {integrity: sha512-D88x1Bqb4aRycFHzrVVacxCf60WkRNE62i+xmT3eAIskIp/ql40I25IYqB7dj2iWd/HEn9/KRb5LfXMYnG1hEA==}
 
   '@napi-rs/wasm-runtime@1.1.4':
     resolution: {integrity: sha512-3NQNNgA1YSlJb/kMH1ildASP9HW7/7kYnRI2szWJaofaS1hWmbGI4H+d3+22aGzXXN9IJ+n+GiFVcGipJP18ow==}
@@ -940,9 +940,9 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  highlight.js@11.11.1:
-    resolution: {integrity: sha512-Xwwo44whKBVCYoliBQwaPvtd/2tYFkRQtXDWj1nackaV2JPXx3L0+Jvd8/qCJ2p+ML0/XVkJ2q+Mr+UVdpJK5w==}
-    engines: {node: '>=12.0.0'}
+  highlight.js@11.13.0:
+    resolution: {integrity: sha512-eyn4tCkC3kKevzvqd8cCxa2q32BRvWj9unB3+4X+2O1JYYuet+bOcKi5eSmnj/T4efffovvinVoYZa0qO/PgQw==}
+    engines: {node: '>=20.0.0'}
 
   iconv-lite@0.5.2:
     resolution: {integrity: sha512-kERHXvpSaB4aU3eANwidg79K8FlrN77m8G9V+0vOR3HYaRifrlwMEpT7ZBJqLSEIHnEgJTHcWK82wwLwwKwtag==}
@@ -1821,7 +1821,7 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  '@kuankuan/k-markdown-parser@1.3.8': {}
+  '@kuankuan/k-markdown-parser@1.4.0': {}
 
   '@napi-rs/wasm-runtime@1.1.4(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)':
     dependencies:
@@ -2533,7 +2533,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  highlight.js@11.11.1: {}
+  highlight.js@11.13.0: {}
 
   iconv-lite@0.5.2:
     dependencies:
