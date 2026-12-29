@@ -4,8 +4,10 @@
   "private": false,
   "scripts": {
     "type-check": "vue-tsc --noEmit -p tsconfig.json --composite false",
-    "lint": "eslint .",
-    "format": "prettier --write src/",
+    "lint": "oxlint .",
+    "lint:fix": "oxlint --fix .",
+    "format": "oxfmt src/ server/ schema/ util/ tests/",
+    "format:check": "oxfmt --check src/ server/ schema/ util/ tests/",
     "build": "vite build"
   },
   "repository": {
@@ -38,11 +40,11 @@
     "@vue/eslint-config-prettier": "^10.2.0",
     "@vue/eslint-config-typescript": "^14.9.0",
     "@vue/tsconfig": "^0.9.1",
-    "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.14.0",
     "jiti": "^2.7.0",
     "npm-run-all2": "^9.1.0",
-    "prettier": "^3.10.3",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
     "rollup-plugin-vue": "^6.0.0",
     "sass-embedded": "^2.3.0",
     "typescript": "~6.0.3",
@@ -50,5 +52,6 @@
     "vite-plugin-dts": "^5.1.2",
     "vue-tsc": "^3.4.5"
   },
+  "type": "module",
   "packageManager": "pnpm@12.31.0"
 }
